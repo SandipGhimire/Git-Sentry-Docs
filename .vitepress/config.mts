@@ -53,7 +53,7 @@ export default defineConfig({
     socialLinks: [
       {
         icon: "github",
-        link: "https://github.com/SandipGhimire/GitSentry",
+        link: "https://github.com/SandipGhimire/Git-Sentry",
       },
     ],
     footer: {

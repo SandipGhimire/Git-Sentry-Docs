@@ -6,22 +6,23 @@ Getting started with GitSentry is quick and easy.
 
 GitSentry is typically used as a development dependency. Choose your preferred package manager:
 
-````carousel
+#### npm
+
 ```bash
-# Using npm
 npm install --save-dev git-sentry
 ```
-<!-- slide -->
+
+#### pnpm
+
 ```bash
-# Using pnpm
 pnpm add -D git-sentry
 ```
-<!-- slide -->
+
+#### yarn
+
 ```bash
-# Using yarn
 yarn add -D git-sentry
 ```
-````
 
 ## Initialization
 

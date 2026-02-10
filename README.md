@@ -1,16 +1,17 @@
-# Nepali Date Ecosystem Documentation
+# GitSentry Documentation
 
-This repository hosts the official documentation for the **Nepali Date ecosystem**, which includes the core [Nepali Date Library](https://github.com/SandipGhimire/nepali-date-library) and associated UI ecosystem.
+This repository hosts the official documentation for **GitSentry**, a config-driven git hook runner for Node.js.
 
 ## Project Scope
 
-This documentation covers:
+GitSentry simplifies Git hook management by centralizing all hook logic into a single `.gitsentryrc` configuration file. This documentation site covers:
 
-- 📅 **Nepali Date Library**: The core TypeScript/JavaScript library for BS/AD conversion and manipulation.
-- 🎨 **UI Components**: Documentation for upcoming Vue and React Nepali Date Pickers.
-- 📚 **Guides & API**: Comprehensive guides, examples, and API references.
+- 🚀 **Getting Started**: Installation and basic setup.
+- ⚙️ **Configuration**: Deep dive into the `.gitsentryrc` schema.
+- 🛠️ **CLI Reference**: Commands for initializing and running hooks.
+- 🛡️ **Hook Options**: Detailed guide on parallel execution, branch filtering, and more.
 
-This site is statically generated using [VitePress](https://vitepress.dev/).
+Built with [VitePress](https://vitepress.dev/).
 
 ## Development
 
@@ -27,9 +28,9 @@ pnpm run dev
 pnpm run build
 ```
 
-## Contributing
+## Related Projects
 
-Contributions to the documentation are welcome! If you find a typo or want to update guide, please feel free to submit a Pull Request.
+- [GitSentry Core](https://github.com/SandipGhimire/Git-Sentry)
 
 ## License
 

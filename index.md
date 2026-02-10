@@ -11,7 +11,7 @@ hero:
       link: /docs/getting-started
     - theme: alt
       text: View on GitHub
-      link: https://github.com/SandipGhimire/GitSentry
+      link: https://github.com/SandipGhimire/Git-Sentry
 features:
   - icon: ⚙️
     title: Config Driven
